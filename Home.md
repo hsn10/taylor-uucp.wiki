@@ -2,4 +2,8 @@ Patches to be examined for possible merge:
 
 1. https://github.com/openbsd/ports/tree/master/net/uucp/patches
 1. https://github.com/pld-linux/uucp
+1. https://github.com/NetBSD/pkgsrc/tree/trunk/net/uucp
+1. https://github.com/dinoex/freebsd-uucp
+
+
 
