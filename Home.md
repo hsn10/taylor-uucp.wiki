@@ -6,5 +6,5 @@ Patches to be examined for possible merge:
 1. https://github.com/dinoex/freebsd-uucp
 https://packages.debian.org/sid/uucp
 https://src.fedoraproject.org/rpms/uucp/tree/master
-
+https://gitweb.gentoo.org/repo/gentoo.git/tree/net-misc/taylor-uucp
 
