@@ -4,7 +4,7 @@ Patches to be examined for possible merge:
 1. https://github.com/pld-linux/uucp
 1. https://github.com/NetBSD/pkgsrc/tree/trunk/net/uucp
 1. https://github.com/dinoex/freebsd-uucp
-https://packages.debian.org/sid/uucp
-https://src.fedoraproject.org/rpms/uucp/tree/master
-https://gitweb.gentoo.org/repo/gentoo.git/tree/net-misc/taylor-uucp
+1. https://packages.debian.org/sid/uucp
+1. https://src.fedoraproject.org/rpms/uucp/tree/master
+1. https://gitweb.gentoo.org/repo/gentoo.git/tree/net-misc/taylor-uucp
 
