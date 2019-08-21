@@ -1,3 +1,5 @@
+See also [Software for UUCP](Software)
+
 Patches to be examined for possible merge:
 
 1. https://github.com/openbsd/ports/tree/master/net/uucp/patches
