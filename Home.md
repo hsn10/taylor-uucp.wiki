@@ -12,3 +12,4 @@ Patches to be examined for possible merge:
 1. https://src.fedoraproject.org/rpms/uucp/tree/epel7
 1. https://gitweb.gentoo.org/repo/gentoo.git/tree/net-misc/taylor-uucp
 1. https://opensource.apple.com/source/uucp/
+1. https://github.com/DigitalHERMES/uucp
