@@ -1,6 +1,6 @@
 ## UUCP WIKI
 * See also [Software for UUCP](Software)
-* See also [Software for UUCP](Software)
+* See also [UUCP Mapping project maps](Maps)
 
 Patches to be examined for possible merge:
 
